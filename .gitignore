@@ -1,1 +1,34 @@
+# VS internal
 .vs/
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# Binaries
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.obj
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake-build-debug/
+cmake-build-release/
+
+# Other temp
+*.log
+*.user
+*.ipch
+*.opendb
+*.tlog
+*.lastbuildstate
