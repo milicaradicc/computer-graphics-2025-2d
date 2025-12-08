@@ -399,6 +399,7 @@ int main() {
     glEnableVertexAttribArray(0);
 
     while (!glfwWindowShouldClose(window)) {
+        double initFrameTime = glfwGetTime();
         if (glfwGetKey(window, GLFW_KEY_ESCAPE) == GLFW_PRESS)
             break;
 
@@ -424,6 +425,8 @@ int main() {
 
         glfwSwapBuffers(window);
         glfwPollEvents();
+
+        while (glfwGetTime() - initFrameTime < 1 / 75.0) {}
     }
 
     glfwTerminate();
