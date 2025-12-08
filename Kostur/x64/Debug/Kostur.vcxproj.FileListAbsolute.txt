@@ -1,3 +1,0 @@
-C:\Users\Vuk\Documents\Vasa\Grafika\RG_V4\Kostur\x64\Debug\glew32.dll
-C:\Users\Lenovo\Desktop\grafika\Kostur\x64\Debug\glew32.dll
-C:\Users\Lenovo\Desktop\projects\computer-graphics-2025-2d\x64\Debug\glew32.dll

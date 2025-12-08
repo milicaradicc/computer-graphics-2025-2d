@@ -32,9 +32,17 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
-    <None Include="color.vert" />
-    <None Include="rect.vert" />
-    <None Include="color.frag" />
-    <None Include="rect.frag" />
+    <None Include="color.frag">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="color.vert">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="rect.frag">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="rect.vert">
+      <Filter>Source Files</Filter>
+    </None>
   </ItemGroup>
 </Project>
