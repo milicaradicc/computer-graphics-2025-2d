@@ -11,7 +11,7 @@ GLFWcursor* cursor;
 
 bool hasStopped = false;
 bool inspectorOn = false;
-int inspectorEnteredStation = -1; // stanica na kojoj je kontrolor usao
+int inspectorEnteredStation = -1;
 int peopleOnBus = 0;
 int peopleTicketed = 0;
 int screenWidth = 800;
